@@ -63,4 +63,4 @@ npm start
 
 ## Authors
 - Sohan Aitharaju
-- [Partner's name]
+- Nahuel Larroquette
